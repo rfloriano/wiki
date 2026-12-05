@@ -45,6 +45,7 @@ extensions = [
     "github_issues_url",
     "github_repos",
     "template",
+    "declaracoes",
 ]
 
 redirects = {
@@ -55,8 +56,19 @@ myst_enable_extensions = [
     "colon_fence",
 ]
 
+# Declarações de associação (serviço no apyb/apyb-bot). Preencha depois do deploy:
+# DECLARACOES_API_URL é a saída ApiUrl do `sam deploy`; TURNSTILE_SITEKEY é a chave pública
+# do widget Turnstile criado na Cloudflare para apyb.python.org.br. Vazios, as páginas avisam
+# que o serviço ainda não está disponível. Para publicar, substitua o valor padrão (a string
+# vazia) dentro de os.environ.get("...", "") pelo valor real; as variáveis de ambiente servem só
+# para testes locais.
+DECLARACOES_API_URL = os.environ.get("DECLARACOES_API_URL", "")
+TURNSTILE_SITEKEY = os.environ.get("TURNSTILE_SITEKEY", "")
+
 templates_context = {
     "now": datetime.now(tz=pytz.timezone("America/Sao_Paulo")),
+    "declaracoes_api_url": DECLARACOES_API_URL,
+    "turnstile_sitekey": TURNSTILE_SITEKEY,
 }
 
 # Add any paths that contain templates here, relative to this directory.
@@ -150,3 +162,4 @@ html_css_files = [
     "css/custom.css",
 ]
 html_title = "Associação Python Brasil"
+

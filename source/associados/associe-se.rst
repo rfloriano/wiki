@@ -31,8 +31,8 @@ Efetivo
 - Direito a votar em eleições para cidade sede da Python Brasil
  
 
-Ja é associado?
-------
+Já é associado?
+---------------
 
 Importante alguns pontos sobre o nosso sistema de gestão de associados:
 
@@ -40,6 +40,7 @@ Importante alguns pontos sobre o nosso sistema de gestão de associados:
 2. O `portal de associados da Stripe <http://billing.stripe.com/p/login/9AQbLt6tactWdTWdQQ>`_ é o local onde você pode **gerenciar** sua assinatura, **atualizar** seus dados de pagamento e ver o **histórico** de pagamentos. O acesso ao portal é realizado utilizando o **e-mail que você usou para fazer a assinatura**, por isso não esqueça de usar o mesmo e-mail sempre!
 3. Ao acessar o portal, **se você informou um e-mail cadastrado, você receberá um e-mail com o link de acesso ao portal**. Caso você não receba o e-mail, verifique sua caixa de spam ou lixo eletrônico, pois o e-mail pode ter sido direcionado para lá, ou você pode ter digitado o e-mail errado.
 4. Não esqueça de acompanhar as novidades da associação nos :doc:`../a-associacao/comunicacao`.
+5. Precisa comprovar a associação? Peça a :doc:`declaração de associação <declaracao>`.
 
 .. important::
 

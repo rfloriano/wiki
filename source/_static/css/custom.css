@@ -15,3 +15,78 @@ body[data-theme=dark] {
 .sidebar-logo {
   padding: 1.5rem 0;
 }
+
+/* Declarações de associação */
+.declaracao-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 34rem;
+  margin: 1rem 0 1.5rem;
+}
+.declaracao-form input[type=email],
+.declaracao-form input[type=text] {
+  padding: 0.4rem 0.5rem;
+  font: inherit;
+}
+.declaracao-form button {
+  align-self: flex-start;
+  padding: 0.4rem 1rem;
+  font: inherit;
+  cursor: pointer;
+}
+[data-tipo=ok] .declaracao-situacao,
+p[data-tipo=ok] {
+  color: #1e7b34;
+}
+[data-tipo=erro] {
+  color: #b3261e;
+}
+[data-tipo=aviso] .declaracao-situacao,
+p[data-tipo=aviso] {
+  color: #8a5a00;
+}
+.declaracao-situacao {
+  font-weight: bold;
+}
+.declaracao-dados dt {
+  font-weight: bold;
+}
+.declaracao-dados dd {
+  margin: 0 0 0.4rem 0;
+}
+.declaracao-form fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+/* Contraste no tema escuro (WCAG AA sobre #011224) */
+body[data-theme=dark] [data-tipo=ok] .declaracao-situacao,
+body[data-theme=dark] p[data-tipo=ok] {
+  color: #6fdc8c;
+}
+body[data-theme=dark] [data-tipo=erro] {
+  color: #ff8a80;
+}
+body[data-theme=dark] [data-tipo=aviso] .declaracao-situacao,
+body[data-theme=dark] p[data-tipo=aviso] {
+  color: #ffd166;
+}
+@media (prefers-color-scheme: dark) {
+  body:not([data-theme=light]) [data-tipo=ok] .declaracao-situacao,
+  body:not([data-theme=light]) p[data-tipo=ok] {
+    color: #6fdc8c;
+  }
+  body:not([data-theme=light]) [data-tipo=erro] {
+    color: #ff8a80;
+  }
+  body:not([data-theme=light]) [data-tipo=aviso] .declaracao-situacao,
+  body:not([data-theme=light]) p[data-tipo=aviso] {
+    color: #ffd166;
+  }
+}

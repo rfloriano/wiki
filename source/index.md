@@ -15,6 +15,8 @@ Boas vindas ao nosso site! Aqui, você encontrará informações sobre a associa
 - [](/apyb/faq)
 
 ## Para pessoas associadas
+- [Pedir a declaração de associação](/associados/declaracao)
+- [Verificar uma declaração de associação](/declaracoes/verificar)
 - [Como organizar eventos usando a infraestrutura da APyB?](/associados/guias/como-organizar-eventos)
 - [Guia para organização da Python Brasil](https://manual.pythonbrasil.org.br)
 
@@ -24,6 +26,7 @@ Boas vindas ao nosso site! Aqui, você encontrará informações sobre a associa
 - [Como utilizar o cofre de senhas da APyB?](/infraestrutura/cofre.md)
 - [Como gerenciar pagamentos com Stripe?](/infraestrutura/stripe.md)
 - [Como acessar o backup dos dados dos associados?](/infraestrutura/backup-associados.md)
+- [Como operar as declarações de associação?](/infraestrutura/declaracoes.md)
 - [Como realizar a Assembleia Online?](/infraestrutura/assembleia.md)
 
 ```{toctree}
@@ -32,6 +35,8 @@ Boas vindas ao nosso site! Aqui, você encontrará informações sobre a associa
 :hidden:
 
 associados/associe-se
+associados/declaracao
+declaracoes/verificar
 associados/guias/index
 associados/assembleia/index
 ```
@@ -62,6 +67,7 @@ pythonbrasil/cdc
 infraestrutura/assembleia
 infraestrutura/backup-associados
 infraestrutura/cofre
+infraestrutura/declaracoes
 infraestrutura/domínios
 infraestrutura/repositórios
 infraestrutura/stripe
